@@ -1,0 +1,1 @@
+# Shopify_rental_management
